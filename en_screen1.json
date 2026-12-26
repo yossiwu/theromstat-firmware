@@ -6,7 +6,8 @@
    "chipFamily": "ESP32-S3",
    "ota": {
     "path": "bin/relay-panel_en_screen1_v3.38.bin",
-    "md5": "176eac426aaf7a1d935b37042fd19cdb"
+    "md5": "176eac426aaf7a1d935b37042fd19cdb",
+    "summary": "auto"
    }
   }
  ]
