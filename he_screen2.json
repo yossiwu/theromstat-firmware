@@ -1,12 +1,12 @@
 {
  "name": "relay-panel he_screen2",
- "version": "3.43v2",
+ "version": "3.45v2",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "bin/relay-panel_he_screen2_v3.43.bin",
-    "md5": "4c8c6dcef92b6f3856a561ecd97aed0c",
+    "path": "bin/relay-panel_he_screen2_v3.45.bin",
+    "md5": "a4b19222be7d21b9feb723ef36e61c61",
     "summary": "auto"
    }
   }
